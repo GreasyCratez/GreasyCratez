@@ -1,9 +1,9 @@
 <h1 align="center">GreasyCratez</h1>
 
-<p align="center"><strong>CRATE-DUG FILTH • MADE FOR MPC</strong></p>
+<p align="center"><strong>Digging in the Cratez • MADE FOR MPC</strong></p>
 
 <p align="center">
-  Hand-built instruments and effects for <strong>Akai MPC standalone</strong>.<br>
+  Clanker-built instruments and effects for <strong>Akai MPC standalone</strong>.<br>
   Hardware-minded panels, touch-first pages, and Q-Link layouts that make sense under your fingers.
 </p>
 
