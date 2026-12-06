@@ -8,9 +8,11 @@
 </p>
 
 <p align="center">
-  <a href="https://greasycratez-plugins.fruitywaterlily32.chatgpt.site">Plugin showcase</a>
+  <a href="https://greasy.wtf/?Cratez">Plugin site</a>
   · <a href="https://github.com/GreasyCratez?tab=repositories">Source</a>
   · <a href="https://ko-fi.com/greazy">Tip jar</a>
+  · <a href="https://x.com/GreasyCratez">X</a>
+  · <a href="https://instagram.com/greasy.wtf">Instagram</a>
 </p>
 
 ## Instruments
@@ -41,6 +43,8 @@
 ## Support the work
 
 Found a bug? Open an issue on that plugin's repository and include the plugin version, MPC model, MPC OS version, and the shortest steps that recreate it.
+
+Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements go out on [X @GreasyCratez](https://x.com/GreasyCratez) and [Instagram @greasy.wtf](https://instagram.com/greasy.wtf).
 
 The plugins are free. If one made a track better, the [Ko-fi tip jar](https://ko-fi.com/greazy) keeps coffee near the and the AI Bills paid. Can't afford to tip? Idgaf, I'd still love to hear your feedback and tracks.
 
