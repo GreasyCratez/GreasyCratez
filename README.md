@@ -42,6 +42,6 @@
 
 Found a bug? Open an issue on that plugin's repository and include the plugin version, MPC model, MPC OS version, and the shortest steps that recreate it.
 
-The plugins are free. If one made a track better, the [Ko-fi tip jar](https://ko-fi.com/greazy) keeps coffee near the soldering iron.
+The plugins are free. If one made a track better, the [Ko-fi tip jar](https://ko-fi.com/greazy) keeps coffee near the and the AI Bills paid. Can't afford to tip? Idgaf, I'd still love to hear your feedback and tracks.
 
 <sub>Hardware and product names are trademarks of their respective owners and are used only to describe compatibility and inspiration. No affiliation or endorsement implied.</sub>
