@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://greasy.wtf/?Cratez">Plugin site</a>
+  <a href="https://greasy.wtf/cratez">Plugin site</a>
   · <a href="https://github.com/GreasyCratez?tab=repositories">Source</a>
   · <a href="https://ko-fi.com/greazy">Tip jar</a>
   · <a href="https://x.com/GreasyCratez">X</a>
