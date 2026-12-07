@@ -11,6 +11,7 @@
   <a href="https://greasy.wtf/cratez">Plugin site</a>
   · <a href="https://github.com/GreasyCratez?tab=repositories">Source</a>
   · <a href="https://ko-fi.com/greazy">Tip jar</a>
+  · <a href="https://greasy.wtf/discord">Discord</a>
   · <a href="https://x.com/GreasyCratez">X</a>
   · <a href="https://instagram.com/greasy.wtf">Instagram</a>
 </p>
@@ -47,7 +48,7 @@
 
 Found a bug? Open an issue on that plugin's repository and include the plugin version, MPC model, MPC OS version, and the shortest steps that recreate it.
 
-Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements go out on [X @GreasyCratez](https://x.com/GreasyCratez) and [Instagram @greasy.wtf](https://instagram.com/greasy.wtf).
+Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements go out on [Discord](https://greasy.wtf/discord). Made something with one? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez), [Instagram @greasy.wtf](https://instagram.com/greasy.wtf), or post it in #show-and-tell on [Discord](https://greasy.wtf/discord).
 
 The plugins are free. If one made a track better, the [Ko-fi tip jar](https://ko-fi.com/greazy) keeps coffee near the and the AI Bills paid. Can't afford to tip? Idgaf, I'd still love to hear your feedback and tracks.
 
