@@ -50,6 +50,6 @@ Found a bug? Open an issue on that plugin's repository and include the plugin ve
 
 Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements go out on [Discord](https://greasy.wtf/discord). Made something with one? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez), [Instagram @greasy.wtf](https://instagram.com/greasy.wtf), or post it in #show-and-tell on [Discord](https://greasy.wtf/discord).
 
-The plugins are free. If one made a track better, the [Ko-fi tip jar](https://ko-fi.com/greazy) keeps coffee near the and the AI Bills paid. Can't afford to tip? Idgaf, I'd still love to hear your feedback and tracks.
+The plugins are free. If one made a track better, the [Ko-fi tip jar](https://ko-fi.com/greazy) keeps the coffee near and the AI bills paid. Can't afford to tip? Idgaf, I'd still love to hear your feedback and tracks.
 
 <sub>Hardware and product names are trademarks of their respective owners and are used only to describe compatibility and inspiration. No affiliation or endorsement implied.</sub>
