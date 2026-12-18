@@ -16,6 +16,8 @@
   · <a href="https://instagram.com/greasy.wtf">Instagram</a>
 </p>
 
+<p align="center"><strong>Got an MPC Sample?</strong> Check out <a href="https://github.com/keremimo/melodee-sample">Melodee OS</a> by <a href="https://github.com/keremimo">keremimo</a>: it runs all our plugins, GUIs included.</p>
+
 ## Instruments
 
 | | | |
