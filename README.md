@@ -14,6 +14,7 @@
   · <a href="https://greasy.wtf/discord">Discord</a>
   · <a href="https://x.com/GreasyCratez">X</a>
   · <a href="https://instagram.com/greasy.wtf">Instagram</a>
+  · <a href="https://www.reddit.com/user/GreasyCratez/">Reddit</a>
 </p>
 
 <p align="center"><strong>Got an MPC Sample?</strong> Check out <a href="https://github.com/keremimo/melodee-sample">Melodee OS</a> by <a href="https://github.com/keremimo">keremimo</a>: it runs all our plugins, GUIs included.</p>
@@ -70,7 +71,7 @@
 
 Found a bug? Open an issue on that plugin's repository and include the plugin version, MPC model, MPC OS version, and the shortest steps that recreate it.
 
-Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements go out on [Discord](https://greasy.wtf/discord). Made something with one? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez), [Instagram @greasy.wtf](https://instagram.com/greasy.wtf), or post it in #show-and-tell on [Discord](https://greasy.wtf/discord).
+Anything else: [support@greasy.wtf](mailto:support@greasy.wtf). New releases and announcements go out on [Discord](https://greasy.wtf/discord). Made something with one? We love being tagged: [X @GreasyCratez](https://x.com/GreasyCratez), [Instagram @greasy.wtf](https://instagram.com/greasy.wtf), [Reddit u/GreasyCratez](https://www.reddit.com/user/GreasyCratez/), or post it in #show-and-tell on [Discord](https://greasy.wtf/discord).
 
 The plugins are free. If one made a track better, the [Ko-fi tip jar](https://ko-fi.com/greazy) keeps the coffee near and the AI bills paid. Can't afford to tip? Idgaf, I'd still love to hear your feedback and tracks.
 
