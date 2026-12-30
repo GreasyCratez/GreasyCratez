@@ -17,7 +17,7 @@
   · <a href="https://www.reddit.com/user/GreasyCratez/">Reddit</a>
 </p>
 
-<p align="center"><strong>Got an MPC Sample?</strong> Check out <a href="https://github.com/keremimo/melodee-sample">Melodee OS</a> by <a href="https://github.com/keremimo">keremimo</a>: it runs all our plugins, GUIs included.</p>
+<p align="center"><strong>Got an MPC Sample?</strong> Check out <a href="https://github.com/keremimo/melodee-sample">Melodee OS</a> by <a href="https://github.com/keremimo">keremimo</a>: it runs all our plugins, GUIs included.<br>Screens for the effects: <a href="https://github.com/GreasyCratez/SamplePanels/releases/latest">newer ones</a>, <a href="https://github.com/keremimo/greasycratez-panels/releases/latest">older ones</a>.</p>
 
 ## Instruments
 
