@@ -114,6 +114,15 @@
 | <img src="assets/plugins/teeterz.png" alt="Teeterz panel" width="100%"><br>**[Teeterz](https://github.com/GreasyCratez/Teeterz)**<br>Seesaw between two effect chains on two tracks · [v0.1.0](https://github.com/GreasyCratez/Teeterz/releases) | <img src="assets/plugins/mirrorz.png" alt="Mirrorz panel" width="100%"><br>**[Mirrorz](https://github.com/GreasyCratez/Mirrorz)**<br>Mirrored pitch shifter, one voice up and one down · [v0.1.0](https://github.com/GreasyCratez/Mirrorz/releases) | <img src="assets/plugins/jitterz.png" alt="Jitterz panel" width="100%"><br>**[Jitterz](https://github.com/GreasyCratez/Jitterz)**<br>Stutter that is always recording · [v0.1.0](https://github.com/GreasyCratez/Jitterz/releases) |
 | <img src="assets/plugins/spellz.png" alt="Spellz panel" width="100%"><br>**[Spellz](https://github.com/GreasyCratez/Spellz)**<br>Bucket-brigade delay with bends, swells and arpeggios · [v0.1.0](https://github.com/GreasyCratez/Spellz/releases) | <img src="assets/plugins/microz.png" alt="Microz panel" width="100%"><br>**[Microz](https://github.com/GreasyCratez/Microz)**<br>Guitar and bass synth with a filter sweep · [v0.1.0](https://github.com/GreasyCratez/Microz/releases) | <img src="assets/plugins/kilnz.png" alt="Kilnz panel" width="100%"><br>**[Kilnz](https://github.com/GreasyCratez/Kilnz)**<br>Stereo heat box with eight drive circuits · [v0.1.0](https://github.com/GreasyCratez/Kilnz/releases) |
 
+## Apps
+
+Games that open from the MPC menu. They close the MPC software, so save your project first. They need MPC OS 3.11 or later with Launchers on.
+
+| | | |
+|---|---|---|
+| <img src="assets/plugins/stackz.png" alt="Stackz screen" width="100%"><br>**[Stackz](https://github.com/GreasyCratez/Stackz)**<br>Two puzzle games: falling pieces and falling capsules · [v0.1.2](https://github.com/GreasyCratez/Stackz/releases) | <img src="assets/plugins/pegz.png" alt="Pegz screen" width="100%"><br>**[Pegz](https://github.com/GreasyCratez/Pegz)**<br>Peg game that plays notes in key with its music · [v0.1.1](https://github.com/GreasyCratez/Pegz/releases) | <img src="assets/plugins/flapperz-app.png" alt="Flapperz, the app screen" width="100%"><br>**[Flapperz, the app](https://github.com/GreasyCratez/FlapperzApp)**<br>One-button flying game with three skies · [v1.0.2](https://github.com/GreasyCratez/FlapperzApp/releases) |
+| <img src="assets/plugins/tankz-app.png" alt="Tankz, the app screen" width="100%"><br>**[Tankz, the app](https://github.com/GreasyCratez/TankzApp)**<br>Tank game with 20 missions and a live chip band · [v1.0.2](https://github.com/GreasyCratez/TankzApp/releases) |   |   |
+
 ## Built for the box
 
 - MPC OS 3.10.1+ and standalone workflow first.
